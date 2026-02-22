@@ -58,4 +58,4 @@ Simply open the `index.html` file in your preferred web browser. To use the CMS 
 
 ## 📄 License
 
-&copy; 2026 NB BOSS. All rights reserved.
+&copy; 2026 Grégoire Legrand. All rights reserved.
